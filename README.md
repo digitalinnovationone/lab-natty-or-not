@@ -32,7 +32,7 @@ O resultado é um vídeo experimental com estética de documentário esportivo, 
 
 A produção explora diferentes enquadramentos e perspectivas para construir uma apresentação visual cinematográfica.
 
-**Vídeo final:** [Assistir ao vídeo]([INSIRA_O_LINK_AQUI](https://lnkd.in/p/dm_XzdQe))
+**Vídeo final:** [Assistir ao vídeo]([https://lnkd.in/p/dm_XzdQe])
 
 ## Reflexão
 
