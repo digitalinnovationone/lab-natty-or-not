@@ -1,51 +1,51 @@
-# Natural ou Fake Natty? Como Vencer na Era das IAs Generativas
+Aqui está o **README atualizado em Markdown puro**, corrigido para refletir o vídeo sem falas.
 
-## 🚀 Introdução
+# Um Dia na Academia 💪
 
-> Woooow! Look at this 👀
+## Descrição
 
-Olá pessoal, Venilton da DIO aqui! Inspirado na hype _"Natty or Not"_ do fisiculturismo, este Lab da DIO te convida a conhecer o mundo das IAs Generativas, explorando o potencial dessas tendências tecnológicas incríveis!
+Um Dia na Academia é um projeto audiovisual experimental desenvolvido para o desafio "Natural ou Fake Natty? Como Vencer na Era das IAs Generativas!", da DIO.
 
-## 🎯 Bora Pro Desafio!? Você Já Venceu 💪🤓
+A proposta é criar um vídeo com estética de documentário esportivo, apresentando um fisiculturista fictício por meio de cenas cinematográficas geradas com inteligência artificial.
 
-### Objetivos
+O objetivo é explorar as possibilidades da IA generativa na criação de personagens, ambientes e sequências audiovisuais realistas.
 
-1. **Explorar IAs Generativas**: Utilize essas tecnologias para criar conteúdos que sejam o mais realista possível. Seja criativo! Você pode produzir imagens, textos, áudios, vídeos ou combinações de tudo isso!
-1. **Potfólio de Projetos**:
-    1. Faça o "fork" deste repositório, criando uma cópia em seu GitHub pessoal;
-    2. Edite seu README com os detalhes do seu projeto, siga nosso [Template](#template) (é só copiar, colar e preencher);
-    3. Submeta o link do seu repositório na plataforma da DIO. Pronto, você acabou de fortalecer seu portfólio de projetos nos perfis do GitHub e DIO 🚀
-1. **Efeito de Rede**: Compartilhe seus resultados nas redes sociais com a hashtag **#LabDIONattyOrNot**. Não esqueça de nos marcar: [DIO](https://www.linkedin.com/school/dio-makethechange) e [falvojr](https://www.linkedin.com/in/falvojr).
+## Tecnologias utilizadas
 
-### Template
+- **ChatGPT:** desenvolvimento do conceito, criação do personagem, planejamento das cenas e elaboração dos prompts.
+- **Google Flow:** criação do personagem e geração das cenas em vídeo utilizando inteligência artificial.
 
-```markdown
-# Título do Projeto Extremamente Aesthetic ;)
+## Processo de criação
 
-## 📒 Descrição
-Breve descrição do seu projeto
+1. **Planejamento:** definição da proposta visual e da temática do documentário.
+2. **Criação do personagem:** desenvolvimento da aparência facial, cabelo, vestimenta e características físicas do atleta.
+3. **Engenharia de prompts:** elaboração de instruções para orientar a geração das imagens e cenas.
+4. **Geração audiovisual:** utilização do Google Flow para produzir as sequências cinematográficas.
+5. **Direção de cenas:** experimentação com diferentes ângulos, enquadramentos, iluminação e movimentos de câmera.
+6. **Ajustes:** testes para melhorar a consistência visual e a naturalidade do personagem.
 
-## 🤖 Tecnologias Utilizadas
-Liste as IAs Generativas e outras ferramentas usadas
+Durante o desenvolvimento, foram identificadas limitações na geração de voz, especialmente na naturalidade da fala e na consistência do áudio. Por isso, a proposta foi adaptada para priorizar a narrativa visual, sem diálogos.
 
-## 🧐 Processo de Criação
-Descreva como você criou o conteúdo
+## Resultados
 
-## 🚀 Resultados
-Apresente os resultados do seu projeto
+O resultado é um vídeo experimental com estética de documentário esportivo, protagonizado por um personagem fictício criado com inteligência artificial.
 
-## 💭 Reflexão (Opcional)
-Comente sobre o desafio de criar algo 'natty' com IA.
-```
+A produção explora diferentes enquadramentos e perspectivas para construir uma apresentação visual cinematográfica.
 
-### Exemplos e Insigths
+**Vídeo final:** [Assistir ao vídeo](INSIRA_O_LINK_AQUI)
 
-- [E-BOOK](/exemplos/E-BOOK.md)
-- [Podcast](/exemplos/PODCAST.md)
-- [Vídeo (Avatar Virtual)](/exemplos/VIDEO.md)
+## Reflexão
 
-## Links Interessantes
+Desenvolver este projeto mostrou que criar conteúdo com inteligência artificial exige mais do que escrever prompts.
 
-[Base10: If You’re Not First, You’re Last: How AI Becomes Mission Critical](https://base10.vc/post/generative-ai-mission-critical/)
+Foi necessário planejar a sequência de cenas, estabelecer uma identidade visual, experimentar diferentes instruções e avaliar os resultados gerados.
 
-![Base10's Trend Map Generative AI](https://github.com/digitalinnovationone/lab-natty-or-not/assets/730492/f4df26e8-f8f7-4419-8252-c69d73ea930c)
+Também foi possível perceber que as ferramentas de IA generativa possuem limitações, principalmente na consistência entre cenas e na geração de áudio.
+
+A experiência demonstrou como a criatividade humana e as ferramentas de inteligência artificial podem trabalhar juntas na produção de conteúdo audiovisual.
+
+---
+
+**Desenvolvido para o desafio DIO — Natural ou Fake Natty?**
+
+#LabDIONattyOrNot #InteligenciaArtificial #IAGenerativa #GoogleFlow #ChatGPT
